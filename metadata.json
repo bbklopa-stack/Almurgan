@@ -1,0 +1,6 @@
+{
+  "name": "مُرجان — Murjan Luxury Seafood House",
+  "description": "دار مأكولات بحرية فاخرة بأسلوب تحريري راقٍ مع تجربة تصميم طبقك البحري المخصّص وسحب الإضافات الفاخرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
